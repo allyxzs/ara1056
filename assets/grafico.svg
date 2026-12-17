@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" role="img" aria-label="Catalog items by destination">
+<rect width="880" height="440" fill="#14100a"/><text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#fff4e0">ARA 1056 — Catalog items by destination</text>
+<text x="40" y="78" font-family="monospace" font-size="14" fill="#d8b98a">25 items · aliases in EN/PT/ES · local rules vary</text>
+<text x="40" y="132" font-family="monospace" font-size="16" fill="#f3e2c7">Recycle</text><rect x="260" y="108" width="293.8" height="36" rx="10" fill="#34d399"/><text x="567.8" y="133" font-family="monospace" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<text x="40" y="194" font-family="monospace" font-size="16" fill="#f3e2c7">Special drop-off</text><rect x="260" y="170" width="470.0" height="36" rx="10" fill="#f87171"/><text x="744.0" y="195" font-family="monospace" font-size="18" font-weight="700" fill="#ffffff">8</text>
+<text x="40" y="256" font-family="monospace" font-size="16" fill="#f3e2c7">Compost</text><rect x="260" y="232" width="293.8" height="36" rx="10" fill="#a3e635"/><text x="567.8" y="257" font-family="monospace" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<text x="40" y="318" font-family="monospace" font-size="16" fill="#f3e2c7">Trash</text><rect x="260" y="294" width="235.0" height="36" rx="10" fill="#94a3b8"/><text x="509.0" y="319" font-family="monospace" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<text x="40" y="380" font-family="monospace" font-size="16" fill="#f3e2c7">Reuse / donate</text><rect x="260" y="356" width="176.2" height="36" rx="10" fill="#ffb340"/><text x="450.2" y="381" font-family="monospace" font-size="18" font-weight="700" fill="#ffffff">3</text>
+</svg>
